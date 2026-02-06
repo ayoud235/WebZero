@@ -1,0 +1,665 @@
+/* ===============================
+   Reset & Base
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: white;
+  background: linear-gradient(-45deg, #0f0f1a, #1b1b3a, #0a0a14);
+  background-size: 400% 400%;
+  animation: bg 15s ease infinite;
+}
+
+/* ===============================
+   Animations
+================================ */
+@keyframes bg {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ===============================
+   Navbar
+================================ */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 80px;
+}
+
+nav span {
+  color: #00c6ff;
+}
+
+nav ul {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+/* ===============================
+   Hero Section
+================================ */
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero span {
+  color: #00c6ff;
+}
+
+.hero button {
+  margin-top: 30px;
+  padding: 15px 40px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.4s ease;
+}
+
+.hero button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 25px #00c6ff, 0 0 60px #00c6ff;
+}
+
+/* ===============================
+   Cards Section
+================================ */
+.cards, .pricing-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 80px 20px;
+  flex-wrap: wrap;
+}
+
+.card, .price-card {
+  background: rgba(255,255,255,0.08);
+  padding: 30px;
+  width: 250px;
+  border-radius: 15px;
+  text-align: center;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 30px rgba(0,198,255,0.15);
+  transition: 0.4s ease;
+}
+
+.card:hover, .price-card:hover {
+  transform: translateY(-15px) scale(1.05);
+  box-shadow: 0 20px 60px rgba(0,198,255,0.3);
+}
+
+/* ===============================
+   Pricing Section
+================================ */
+.pricing-section {
+  padding: 60px 20px;
+}
+
+.pricing-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.pricing-header h2 {
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #ffffff;
+  display: inline-block;
+  position: relative;
+}
+
+.pricing-header h2::after {
+  content: "";
+  display: block;
+  width: 60%;
+  height: 3px;
+  margin: 12px auto 0;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  border-radius: 5px;
+}
+
+.pricing-header p {
+  margin-top: 20px;
+  font-size: 16px;
+  color: rgba(255,255,255,0.7);
+  letter-spacing: 0.8px;
+}
+
+.pricing-card {
+  width: 300px;
+  padding: 30px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 20px;
+  text-align: center;
+}
+
+.pricing-card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.pricing-card ul li {
+  margin-bottom: 10px;
+}
+
+/* ===============================
+   Contact Section
+================================ */
+.contact-section {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.contact-header h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #00c6ff;
+}
+
+.contact-header p {
+  font-size: 18px;
+  margin-bottom: 40px;
+  color: #cceeff;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+
+.contact-card {
+  background: rgba(255,255,255,0.05);
+  padding: 30px;
+  width: 220px;
+  border-radius: 20px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 30px rgba(0,198,255,0.2);
+  transition: 0.4s ease;
+  position: relative;
+}
+
+.contact-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 0 50px rgba(0,198,255,0.5);
+}
+
+.contact-card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #00c6ff;
+}
+
+.contact-card p {
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: #cceeff;
+}
+
+.contact-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 0 20px rgba(0,198,255,0.6);
+  transition: 0.4s ease;
+}
+
+.contact-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 35px rgba(0,198,255,0.9);
+}
+
+/* ===============================
+   Email & Phone Slide Animation
+================================ */
+.email-right, .phone-right {
+  position: absolute;
+  right: -300px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255,255,255,0.08);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 30px rgba(0,198,255,0.3);
+  color: white;
+  transition: 0.5s ease;
+  text-align: left;
+  min-width: 250px;
+}
+
+.email-right.active, .phone-right.active {
+  right: 20px;
+}
+
+/* ===============================
+   Overlay Form
+================================ */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at top, #00c6ff33, #050510 70%);
+  backdrop-filter: blur(20px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.8s ease;
+  z-index: 999;
+}
+
+.overlay.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.form-box {
+  background: rgba(255,255,255,0.08);
+  padding: 40px;
+  width: 420px;
+  border-radius: 20px;
+  box-shadow: 0 0 60px rgba(0,198,255,0.4);
+  transform: scale(0.8);
+  transition: 0.6s ease;
+}
+
+.overlay.active .form-box {
+  transform: scale(1);
+}
+
+.form-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #00c6ff;
+}
+
+.form-box input,
+.form-box textarea,
+.form-box select {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.1);
+  color: white;
+}
+
+textarea {
+  resize: none;
+  height: 90px;
+}
+
+/* ===============================
+   Buttons inside overlay
+================================ */
+.send {
+  width: 100%;
+  margin-top: 10px;
+  position: relative;
+  padding: 14px;
+  border-radius: 30px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  cursor: pointer;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0,198,255,0.6);
+  transition: 0.4s ease;
+}
+
+.send::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255,255,255,0.4),
+    transparent
+  );
+  transform: translateX(-100%);
+}
+
+.send:hover::before {
+  transform: translateX(100%);
+  transition: 0.6s;
+}
+
+.send:hover {
+  box-shadow: 0 0 35px rgba(0,198,255,0.9);
+  transform: scale(1.06);
+}
+
+.close {
+  margin-top: 12px;
+  padding: 12px;
+  width: 100%;
+  border-radius: 30px;
+  border: 1px solid rgba(255,255,255,0.3);
+  background: rgba(255,255,255,0.05);
+  color: #cceeff;
+  font-size: 15px;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  transition: 0.4s ease;
+}
+
+.close:hover {
+  background: rgba(255,255,255,0.12);
+  box-shadow: 0 0 20px rgba(255,255,255,0.2);
+  transform: translateY(-2px);
+}
+
+/* ===============================
+   Footer
+================================ */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #090911;
+}
+
+/* Contact Us بالأبيض */
+.contact-header h2 { color: white; }
+
+.logo {
+  font-size: 32px;      /* حجم الشعار */
+  font-weight: bold;
+  color: white;         /* اللون الافتراضي لكلمة Web */
+}
+
+.logo .blue {
+  color: #00c6ff;       /* اللون الأزرق لكلمة Zero */
+}
+
+
+.email-card {
+  position: relative;
+  width: 250px;
+  min-height: 150px;
+}
+
+/* الكرت الأساسي */
+.email-front, .email-back {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px;
+  border-radius: 15px;
+  background: rgba(0,198,255,0.1);
+  color: white;
+  text-align: center;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+/* الكرت الجديد مخفي في البداية */
+.email-back {
+  opacity: 0;
+  transform: translateX(50px); /* يتحرك قليلاً من اليمين */
+  pointer-events: none;
+}
+
+/* عند تفعيل الكرت الجديد */
+.email-card.active .email-front {
+  opacity: 0;
+  transform: translateX(-50px);
+}
+
+.email-card.active .email-back {
+  opacity: 1;
+  transform: translateX(0);
+  pointer-events: auto;
+}
+
+
+/* ===== Phone Card Animation ===== */
+
+.phone-card {
+  position: relative;
+  width: 220px;
+  min-height: 160px;
+  overflow: hidden;
+}
+
+/* الواجهة والكرت الخلفي */
+.phone-front,
+.phone-back {
+  position: absolute;
+  inset: 0;
+  padding: 25px;
+  border-radius: 20px;
+  background: rgba(0, 0, 0, 0.6); /* بدون الأزرق الخافت */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  transition: all 0.5s ease;
+  border: 1px solid #00c6ff;
+}
+
+/* الخلفي مخفي */
+.phone-back {
+  opacity: 0;
+  transform: translateX(60px);
+  pointer-events: none;
+}
+
+/* عند التفعيل */
+.phone-card.active .phone-front {
+  opacity: 0;
+  transform: translateX(-60px);
+}
+
+.phone-card.active .phone-back {
+  opacity: 1;
+  transform: translateX(0);
+  pointer-events: auto;
+}
+
+/* نص الرقم */
+.phone-back h4 {
+  color: #00c6ff;
+  margin-bottom: 8px;
+}
+
+.phone-back p {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+
+:root {
+  --card-bg: rgba(20, 30, 50, 0.55);
+  --card-border: rgba(0, 180, 255, 0.35);
+  --glow-color: rgba(0, 180, 255, 0.45);
+  --btn-bg: linear-gradient(135deg, #00c6ff, #0072ff);
+  --text-main: #ffffff;
+  --text-sub: #cfd9ff;
+}
+
+/* container of cards */
+.contact-cards {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* unified card style */
+.contact-card {
+  width: 260px;
+  padding: 28px;
+  text-align: center;
+  border-radius: 20px;
+  background: var(--card-bg);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--card-border);
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.45);
+  transition: all 0.35s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* glowing hover effect */
+.contact-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 0 35px var(--glow-color);
+}
+
+/* title */
+.contact-card h3 {
+  color: var(--text-main);
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+/* description */
+.contact-card p {
+  color: var(--text-sub);
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+/* button */
+.contact-card button {
+  padding: 12px 26px;
+  border-radius: 999px;
+  border: none;
+  background: var(--btn-bg);
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contact-card button:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+
+@media (max-width: 1024px) {
+  nav {
+    padding: 20px 40px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .contact-cards {
+    gap: 20px;
+  }
+
+  .contact-card {
+    width: 230px;
+    padding: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  nav {
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .hero {
+    padding: 90px 20px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+    line-height: 1.2;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .contact-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-card {
+    width: 90%;
+    max-width: 360px;
+  }
+
+  .contact-card h3 {
+    font-size: 20px;
+  }
+
+  .contact-card p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .hero h1 {
+    font-size: 26px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .contact-card {
+    padding: 22px;
+  }
+
+  footer {
+    font-size: 13px;
+  }
+}

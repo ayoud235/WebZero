@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>WebZero | Professional Web Design</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="{{ url_for('static', filename='favicon.jpg') }}">
+
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script defer src="{{ url_for('static', filename='script.js') }}"></script>
+</head>
+<body>
+
+  <!-- ================= Navbar ================= -->
+  <nav>
+    <h2 class="logo">Web<span class="blue">Zero</span></h2>
+
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ================= Hero Section ================= -->
+  <section class="hero">
+    <h1>Build Your <span>Professional Website</span></h1>
+    <p>We create modern, fast & responsive websites for your business.</p>
+  </section>
+
+  
+
+  <!-- ================= Services Section ================= -->
+  <section id="services" class="cards">
+    <div class="card">
+      <h3>Landing Page</h3>
+      <p>Perfect for ads & personal brands.</p>
+    </div>
+    <div class="card">
+      <h3>Business Website</h3>
+      <p>Professional design for companies.</p>
+    </div>
+    <div class="card">
+      <h3>Full Web App</h3>
+      <p>Frontend + Backend solutions.</p>
+    </div>
+  </section>
+
+  <!-- ================= Pricing Section ================= -->
+  <section id="pricing" class="pricing-section">
+    <div class="pricing-header">
+      <h2>Our Pricing Plans</h2>
+      <p>Choose the plan that fits your business needs</p>
+    </div>
+    <div class="pricing-container">
+      <div class="pricing-card">
+        <h3>Standard</h3>
+        <p class="price">15,000 – 20,000 DZD</p>
+        <ul>
+          <li>One Page Website</li>
+          <li>Modern & Clean Design</li>
+          <li>Responsive Layout</li>
+          <li>Basic Sections</li>
+          <li>Fast Loading</li>
+        </ul>
+      </div>
+      <div class="pricing-card featured">
+        <h3>Professional</h3>
+        <p class="price">30,000 – 40,000 DZD</p>
+        <ul>
+          <li>3 to 5 Pages</li>
+          <li>Premium Design</li>
+          <li>Smooth Transitions</li>
+          <li>Interactive JavaScript</li>
+          <li>Contact Form with Validation</li>
+        </ul>
+      </div>
+      <div class="pricing-card">
+        <h3>Premium</h3>
+        <p class="price">60,000 – 80,000 DZD</p>
+        <ul>
+          <li>Custom Design</li>
+          <li>Advanced Animations</li>
+          <li>Backend Integration (Node.js)</li>
+          <li>Form Data Handling</li>
+          <li>SEO Ready Structure</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Contact Section ================= -->
+  <section id="contact" class="contact-section">
+    <div class="contact-header">
+      <h2>Contact Us</h2>
+      <p>Choose your preferred method to reach us</p>
+    </div>
+
+    <div class="contact-container">
+      <!-- Email Card -->
+      <div class="contact-card email-card">
+        <div class="email-front">
+          <h3>Email</h3>
+          <p>Send us an email directly</p>
+          <button class="contact-btn" onclick="showEmailCard()">Send Email</button>
+
+        </div>
+        <div class="email-back" id="emailBack">
+          <h3>WebZero Email</h3>
+          <p>webzero501@gmail.com</p>
+        </div>
+        
+      </div>
+
+      <!-- Phone Card -->
+      <div class="contact-card phone-card" id="phoneCard">
+        <div class="phone-front">
+        <h3>Phone</h3>
+        <p>Call us anytime</p>
+        <button class="contact-btn" onclick="showPhone()">Call Now</button>
+        </div>
+        <div class="phone-back">
+          <h4>WebZero Number</h4>
+          <p>+213 774 230 592</p>
+        </div>
+      </div>
+
+      <!-- WhatsApp Card -->
+      <div class="contact-card">
+        <h3>Facebook</h3>
+        <p>Chat with us Now</p>
+        <a href="https://www.facebook.com/profile.php?id=61579044933264" target="_blank" class="contact-btn">Message</a>
+      </div>
+
+      <!-- Instagram Card -->
+      <div class="contact-card">
+        <h3>Instagram</h3>
+        <p>Follow & DM us</p>
+        <a href="https://www.instagram.com/webze.ro?igsh=MWt6azM3NDdycXRldA==" target="_blank" class="contact-btn">Visit Profile</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Footer ================= -->
+  <footer>
+    <p>© 2026 WebZero. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
